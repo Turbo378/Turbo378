@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, I'm Turbo378
 
-<!--
-**Turbo378/Turbo378** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · Lithuanian native, Polish speaker
 
-Here are some ideas to get you started:
+**Toolbox:** `C` · `Python & Django` · `TypeScript & Node.js` · `Java & Kotlin` · `HTML & CSS` · `Perl` · `Go & PostgreSQL`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Native Turkish, fluent Italian
+
+### Who am I
+
+- 🔭 Currently building a tool that scratches my own itch
+- 🌱 Learning Norwegian and Hungarian
+- ⚡ Never far from reading
+
+### Right now
+
+- 🧪 Exploring CSS
+- 📚 Learning C++ and Scala
+- 🔨 Building a notes app
+
+_Happy coding!_
